@@ -8,5 +8,7 @@ entry file >> main.go >> main function
 
 go build filename >> create binary for system >> portable executable 
 
+go run main.go >> running code
+
 
 
